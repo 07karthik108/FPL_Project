@@ -12,7 +12,7 @@ TEST_SEASON = '2025-26'
 VALIDATION_END_GW = 19
 TEST_START_GW = VALIDATION_END_GW + 1
 LIVE_SEASON = '2026-27'
-LIVE_CUTOFF = 15  # Use only once GW15 is complete and data is available.
+LIVE_CUTOFF = 10  # Last completed gameweek in the available 2026-27 data.
 SEASONS = (*TRAIN_SEASONS, VALIDATION_SEASON, LIVE_SEASON)
 RANDOM_SEED = 42
 

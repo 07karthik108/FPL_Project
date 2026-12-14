@@ -1,0 +1,76 @@
+﻿player_id,player_name,team_id,position,player_price,club,gameweek,predicted_points,starter,captain,vice_captain,counted_points
+572,Konstantinos Tzolakis,11,GK,4.7,Hull City,11,3.4450984,True,False,False,3.4450984
+112,Jan Paul van Hecke,19,DEF,5.0,Spurs,11,4.108281,True,False,False,4.108281
+504,Luka Vušković,5,DEF,5.2,Brighton,11,3.4392958,True,False,False,3.4392958
+91,Ethan Pinnock,7,DEF,4.5,Coventry City,11,3.4057078,True,False,False,3.4057078
+154,Cole Palmer,6,MID,9.8,Chelsea,11,5.752389,True,True,False,11.504778
+426,Bruno Borges Fernandes,16,MID,11.7,Man Utd,11,5.405164,True,False,True,5.405164
+512,Mohammed Kudus,19,MID,6.6,Spurs,11,5.0580845,True,False,False,5.0580845
+68,Marcus Tavernier,3,MID,6.6,Bournemouth,11,4.458827,True,False,False,4.458827
+79,Francisco Evanilson de Lima Barbosa,3,FWD,6.4,Bournemouth,11,5.2424693,True,False,False,5.2424693
+166,Nicolas Jackson,2,FWD,7.0,Aston Villa,11,5.076113,True,False,False,5.076113
+379,Alexander Isak,14,FWD,9.2,Liverpool,11,4.774139,True,False,False,4.774139
+567,Lukás Hornícek,17,GK,5.0,Newcastle,11,2.9345307,False,False,False,0.0
+330,Jayden Bogle,13,DEF,4.8,Leeds,11,2.9607372,False,False,False,0.0
+472,Murillo Costa dos Santos,18,DEF,5.5,Nott'm Forest,11,2.451931,False,False,False,0.0
+427,Bryan Mbeumo,16,MID,7.9,Man Utd,11,3.7601814,False,False,False,0.0
+572,Konstantinos Tzolakis,11,GK,4.7,Hull City,12,3.7872295,True,False,False,3.7872295
+330,Jayden Bogle,13,DEF,4.8,Leeds,12,3.822259,True,False,False,3.822259
+504,Luka Vušković,5,DEF,5.2,Brighton,12,3.5733767,True,False,False,3.5733767
+472,Murillo Costa dos Santos,18,DEF,5.5,Nott'm Forest,12,3.3702254,True,False,False,3.3702254
+426,Bruno Borges Fernandes,16,MID,11.7,Man Utd,12,6.31038,True,True,False,12.62076
+154,Cole Palmer,6,MID,9.8,Chelsea,12,5.4777055,True,False,True,5.4777055
+427,Bryan Mbeumo,16,MID,7.9,Man Utd,12,4.573868,True,False,False,4.573868
+68,Marcus Tavernier,3,MID,6.6,Bournemouth,12,4.076419,True,False,False,4.076419
+166,Nicolas Jackson,2,FWD,7.0,Aston Villa,12,4.9433694,True,False,False,4.9433694
+79,Francisco Evanilson de Lima Barbosa,3,FWD,6.4,Bournemouth,12,3.9068723,True,False,False,3.9068723
+379,Alexander Isak,14,FWD,9.2,Liverpool,12,3.8247738,True,False,False,3.8247738
+567,Lukás Hornícek,17,GK,5.0,Newcastle,12,2.9699745,False,False,False,0.0
+112,Jan Paul van Hecke,19,DEF,5.0,Spurs,12,2.874888,False,False,False,0.0
+91,Ethan Pinnock,7,DEF,4.5,Coventry City,12,2.4167063,False,False,False,0.0
+512,Mohammed Kudus,19,MID,6.6,Spurs,12,3.3831878,False,False,False,0.0
+572,Konstantinos Tzolakis,11,GK,4.7,Hull City,13,3.5950909,True,False,False,3.5950909
+112,Jan Paul van Hecke,19,DEF,5.0,Spurs,13,3.2730398,True,False,False,3.2730398
+91,Ethan Pinnock,7,DEF,4.5,Coventry City,13,3.2166877,True,False,False,3.2166877
+472,Murillo Costa dos Santos,18,DEF,5.5,Nott'm Forest,13,3.176189,True,False,False,3.176189
+154,Cole Palmer,6,MID,9.8,Chelsea,13,6.056997,True,True,False,12.113994
+426,Bruno Borges Fernandes,16,MID,11.7,Man Utd,13,5.741749,True,False,True,5.741749
+512,Mohammed Kudus,19,MID,6.6,Spurs,13,4.507612,True,False,False,4.507612
+427,Bryan Mbeumo,16,MID,7.9,Man Utd,13,4.3688803,True,False,False,4.3688803
+68,Marcus Tavernier,3,MID,6.6,Bournemouth,13,4.3220935,True,False,False,4.3220935
+166,Nicolas Jackson,2,FWD,7.0,Aston Villa,13,4.7176247,True,False,False,4.7176247
+379,Alexander Isak,14,FWD,9.2,Liverpool,13,4.277182,True,False,False,4.277182
+567,Lukás Hornícek,17,GK,5.0,Newcastle,13,3.3270216,False,False,False,0.0
+504,Luka Vušković,5,DEF,5.2,Brighton,13,2.589036,False,False,False,0.0
+330,Jayden Bogle,13,DEF,4.8,Leeds,13,2.148583,False,False,False,0.0
+79,Francisco Evanilson de Lima Barbosa,3,FWD,6.4,Bournemouth,13,4.008535,False,False,False,0.0
+567,Lukás Hornícek,17,GK,5.0,Newcastle,14,3.3463368,True,False,False,3.3463368
+330,Jayden Bogle,13,DEF,4.8,Leeds,14,4.1346316,True,False,False,4.1346316
+472,Murillo Costa dos Santos,18,DEF,5.5,Nott'm Forest,14,3.1028962,True,False,False,3.1028962
+504,Luka Vušković,5,DEF,5.2,Brighton,14,3.0042639,True,False,False,3.0042639
+426,Bruno Borges Fernandes,16,MID,11.7,Man Utd,14,6.6598406,True,True,False,13.3196812
+154,Cole Palmer,6,MID,9.8,Chelsea,14,5.092161,True,False,False,5.092161
+427,Bryan Mbeumo,16,MID,7.9,Man Utd,14,4.878837,True,False,False,4.878837
+68,Marcus Tavernier,3,MID,6.6,Bournemouth,14,4.120996,True,False,False,4.120996
+512,Mohammed Kudus,19,MID,6.6,Spurs,14,3.6288052,True,False,False,3.6288052
+166,Nicolas Jackson,2,FWD,7.0,Aston Villa,14,5.3364644,True,False,True,5.3364644
+79,Francisco Evanilson de Lima Barbosa,3,FWD,6.4,Bournemouth,14,4.7403984,True,False,False,4.7403984
+572,Konstantinos Tzolakis,11,GK,4.7,Hull City,14,2.8232398,False,False,False,0.0
+112,Jan Paul van Hecke,19,DEF,5.0,Spurs,14,2.5583286,False,False,False,0.0
+91,Ethan Pinnock,7,DEF,4.5,Coventry City,14,2.147921,False,False,False,0.0
+379,Alexander Isak,14,FWD,9.2,Liverpool,14,3.3313475,False,False,False,0.0
+572,Konstantinos Tzolakis,11,GK,4.7,Hull City,15,3.3296876,True,False,False,3.3296876
+504,Luka Vušković,5,DEF,5.2,Brighton,15,3.2138014,True,False,False,3.2138014
+472,Murillo Costa dos Santos,18,DEF,5.5,Nott'm Forest,15,3.0654616,True,False,False,3.0654616
+112,Jan Paul van Hecke,19,DEF,5.0,Spurs,15,2.602795,True,False,False,2.602795
+426,Bruno Borges Fernandes,16,MID,11.7,Man Utd,15,6.454124,True,True,False,12.908248
+427,Bryan Mbeumo,16,MID,7.9,Man Utd,15,5.018852,True,False,True,5.018852
+154,Cole Palmer,6,MID,9.8,Chelsea,15,4.0870647,True,False,False,4.0870647
+512,Mohammed Kudus,19,MID,6.6,Spurs,15,3.6951232,True,False,False,3.6951232
+68,Marcus Tavernier,3,MID,6.6,Bournemouth,15,3.6093893,True,False,False,3.6093893
+379,Alexander Isak,14,FWD,9.2,Liverpool,15,4.1408634,True,False,False,4.1408634
+166,Nicolas Jackson,2,FWD,7.0,Aston Villa,15,3.9711304,True,False,False,3.9711304
+567,Lukás Hornícek,17,GK,5.0,Newcastle,15,3.3237066,False,False,False,0.0
+330,Jayden Bogle,13,DEF,4.8,Leeds,15,2.1949048,False,False,False,0.0
+91,Ethan Pinnock,7,DEF,4.5,Coventry City,15,2.0973907,False,False,False,0.0
+79,Francisco Evanilson de Lima Barbosa,3,FWD,6.4,Bournemouth,15,2.653977,False,False,False,0.0

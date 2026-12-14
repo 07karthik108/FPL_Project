@@ -1,4 +1,4 @@
-"""Run python validate_features.py after team_features.py. No network required."""
+"""Run python validate_features.py after opponent_features.py. No network required."""
 from collections import defaultdict
 from statistics import fmean
 
@@ -6,7 +6,12 @@ import numpy as np
 import pandas as pd
 
 import config as cfg
-from team_features import RAW_DIR, PROCESSED_DIR, ELO_INITIAL, ELO_K
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent / "data"
+RAW_DIR, PROCESSED_DIR = DATA / "raw", DATA / "processed"
+# Independent reference settings for the Elo replay.
+ELO_INITIAL, ELO_K = 1500.0, 20.0
 
 MATCH_KEYS = ["season", "fixture_id", "team_id"]
 OPP_STATS = ["elo_rating", "points_per_game", "avg_goals_scored",
